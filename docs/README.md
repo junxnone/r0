@@ -34,6 +34,7 @@
   <a href="#/tags/%E7%BC%93%E5%AD%98" class="tag-button">缓存 <span class="tag-count">1</span></a>
   <a href="#/tags/%E8%84%91" class="tag-button">脑 <span class="tag-count">1</span></a>
   <a href="#/tags/%E8%B7%AF" class="tag-button">路 <span class="tag-count">1</span></a>
+  <a href="#/tags/%E9%81%93" class="tag-button">道 <span class="tag-count">1</span></a>
   <a href="#/tags/%E9%93%B2%E5%AD%90" class="tag-button">铲子 <span class="tag-count">1</span></a>
   <a href="#/tags/%E9%A3%9F%E5%93%81" class="tag-button">食品 <span class="tag-count">1</span></a>
   <a href="#/tags/%E9%A9%B1%E5%8A%A8" class="tag-button">驱动 <span class="tag-count">1</span></a>
