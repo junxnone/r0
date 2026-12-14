@@ -10,11 +10,12 @@
 ## 📚 按标签浏览
 
 <div class="tag-buttons">
-  <a href="#/tags/AI" class="tag-button">AI <span class="tag-count">2</span></a>
+  <a href="#/tags/AI" class="tag-button">AI <span class="tag-count">3</span></a>
   <a href="#/tags/%E9%97%AE%E9%A2%98" class="tag-button">问题 <span class="tag-count">2</span></a>
   <a href="#/tags/VibeCoding" class="tag-button">VibeCoding <span class="tag-count">1</span></a>
   <a href="#/tags/%E4%B8%87%E7%89%A9" class="tag-button">万物 <span class="tag-count">1</span></a>
   <a href="#/tags/%E4%B8%AA%E4%BA%BA%E8%83%BD%E5%8A%9B" class="tag-button">个人能力 <span class="tag-count">1</span></a>
+  <a href="#/tags/%E4%B9%8B%E4%B8%8A" class="tag-button">之上 <span class="tag-count">1</span></a>
   <a href="#/tags/%E4%BA%BA%E7%94%9F" class="tag-button">人生 <span class="tag-count">1</span></a>
   <a href="#/tags/%E4%BF%A1%E6%81%AF" class="tag-button">信息 <span class="tag-count">1</span></a>
   <a href="#/tags/%E4%BF%AE%E8%BA%AB" class="tag-button">修身 <span class="tag-count">1</span></a>
